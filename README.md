@@ -77,5 +77,11 @@ Com este projeto, é possível:
 
 ---
 
-## 📜 Licença
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+## Aviso ⚠️
+
+Este projeto utiliza **dados fictícios e anonimizados**, criados apenas para fins de estudo e demonstração.  
+Nenhuma informação real de clientes, contratos, boletos ou notas fiscais foi utilizada.  
+
+O objetivo é apresentar um exemplo de análise de dados e geração de dashboards aplicáveis em um contexto empresarial,  
+mas sem expor informações sensíveis ou que possam ferir a **LGPD (Lei Geral de Proteção de Dados)**.
