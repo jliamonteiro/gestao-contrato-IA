@@ -68,29 +68,6 @@ Com este projeto, é possível:
 
 ---
 
-## ▶️ Como Executar
-1. Clone o repositório:
-   ```bash
-   git clone https://github.com/seu-usuario/gestao-financeira-insights.git
-   cd gestao-financeira-insights
-   ```
-
-2. Instale as dependências:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. Adicione os arquivos:
-   - `contratos_dados.csv` → pasta `data/`
-   - `nfs-nfse_dados.csv` → pasta `data/`
-   - PDFs de boletos → pasta `data/boletos/`
-
-4. Execute o notebook ou rode o script principal:
-   ```bash
-   python src/main.py
-   ```
-
----
 
 ## 📈 Exemplo de Insights
 - **Contrato 123** vence em 7 dias.  
